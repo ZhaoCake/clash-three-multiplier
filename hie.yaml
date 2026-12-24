@@ -1,0 +1,12 @@
+cradle:
+  cabal:
+    - path: "./src"
+      component: "lib:three-multiplier"
+    - path: "./tests/doctests.hs"
+      component: "three-multiplier:doctests"
+    - path: "./tests"
+      component: "three-multiplier:test-library"
+    - path: "./bin/Clashi.hs"
+      component: "three-multiplier:exe:clashi"
+    - path: "./bin/Clash.hs"
+      component: "three-multiplier:exe:clash"
