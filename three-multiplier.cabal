@@ -115,6 +115,7 @@ library
   hs-source-dirs: src
   exposed-modules:
     Multiplier.Combinational
+    Multiplier.Spec
   default-language: Haskell2010
 
 -- Builds the executable 'clash', with three-multiplier project in scope
