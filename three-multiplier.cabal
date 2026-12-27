@@ -114,6 +114,7 @@ library
   import: common-options
   hs-source-dirs: src
   exposed-modules:
+    Multiplier.Pipelined
     Multiplier.Combinational
     Multiplier.Spec
   default-language: Haskell2010
@@ -157,7 +158,7 @@ test-suite test-library
   ghc-options: -threaded
   main-is: unittests.hs
   other-modules:
-    Tests.Multiplier.Combinational
+    Tests.Multiplier.PipelinedTest
   build-depends:
     three-multiplier,
     QuickCheck,

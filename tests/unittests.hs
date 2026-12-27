@@ -2,9 +2,9 @@ import Prelude
 
 import Test.Tasty
 
-import qualified Tests.Multiplier.Combinational
+import qualified Tests.Multiplier.PipelinedTest
 
 main :: IO ()
 main = defaultMain $ testGroup "."
-  [ Tests.Multiplier.Combinational.accumTests
+  [ Tests.Multiplier.PipelinedTest.mulPipeTests
   ]
